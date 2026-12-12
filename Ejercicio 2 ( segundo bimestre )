@@ -1,0 +1,13 @@
+# Precios de productos del minimarket en Loja
+precios = [1.50, 2.00, 0.75, 3.20, 1.10]
+total = 0
+
+# Sumar todos los precios
+for precio in precios:
+    total = total + precio
+
+# Calcular promedio
+promedio = total / len(precios)
+
+print(f"Total: {total}")
+print(f"Promedio: {promedio}")
