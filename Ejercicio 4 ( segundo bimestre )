@@ -1,0 +1,18 @@
+notas = []
+suma = 0
+
+for i in range(5):
+    nota = float(input(f"Nota {i+1}: "))
+    notas.append(nota)
+    suma = suma + nota
+
+promedio = suma / len(notas)
+
+# Contar las que superan el promedio
+contador = 0
+for nota in notas:
+    if nota > promedio:
+        contador = contador + 1
+
+print(f"Promedio: {promedio}")
+print(f"Notas por encima del promedio: {contador}")
