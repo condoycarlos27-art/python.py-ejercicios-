@@ -1,0 +1,14 @@
+# Arreglo para 6 notas
+notas = []
+
+# Cargar las notas
+for i in range(6):
+    nota = float(input(f"Nota del estudiante {i+1}: "))
+    notas.append(nota)
+
+# Revisar quién aprobó
+for i in range(6):
+    if notas[i] >= 7:
+        print(f"Estudiante {i+1} APROBÓ con {notas[i]}")
+    else:
+        print(f"Estudiante {i+1} NO APROBÓ con {notas[i]}")
