@@ -1,0 +1,6 @@
+# Arreglo de nombres de estudiantes
+nombres = ["Ana", "Luis", "María", "Carlos", "Sofía"]
+
+# Mostrar uno por uno
+for i in range(len(nombres)):
+    print(f"Estudiante {i+1}: {nombres[i]}")
