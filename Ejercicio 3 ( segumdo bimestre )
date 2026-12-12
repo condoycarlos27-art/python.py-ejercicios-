@@ -1,0 +1,18 @@
+notas = []
+
+for i in range(5):
+    nota = float(input(f"Nota del estudiante {i+1}: "))
+    notas.append(nota)
+
+# Supongo que la primera es mayor y menor
+mayor = notas[0]
+menor = notas[0]
+
+for nota in notas:
+    if nota > mayor:
+        mayor = nota
+    if nota < menor:
+        menor = nota
+
+print(f"Nota más alta: {mayor}")
+print(f"Nota más baja: {menor}")
