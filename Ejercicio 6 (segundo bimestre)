@@ -1,0 +1,21 @@
+notas = []
+for i in range(12):
+    while True:
+        n = float(input(f"Nota {i+1}: "))
+        if 0 <= n <= 10:
+            notas.append(n); break
+        print("Debe estar entre 0 y 10")
+
+promedio = sum(notas) / 12
+aprobados = sum(1 for n in notas if n >= 7)
+reprobados = 12 - aprobados
+mayor = max(notas); menor = min(notas)
+posMayor = notas.index(mayor)+1; posMenor = notas.index(menor)+1
+
+print(f"Promedio: {promedio:.2f}")
+print(f"Aprobados: {aprobados}, Reprobados: {reprobados}")
+print(f"Mayor: {mayor} en pos {posMayor}, Menor: {menor} en pos {posMenor}")
+if promedio >= 9: print("Excelente")
+elif promedio >= 7: print("Bueno")
+elif promedio >= 5: print("Regular")
+else: print("Deficiente")
