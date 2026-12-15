@@ -1,0 +1,12 @@
+gastos = []
+for i in range(7):
+    while True:
+        g = float(input(f"Gasto día {i+1}: "))
+        if g >= 0: gastos.append(g); break
+total = sum(gastos); promedio = total/7
+mayor = max(gastos); menor = min(gastos)
+print(f"Total: ${total:.2f}, Promedio: ${promedio:.2f}")
+print(f"Mayor gasto día {gastos.index(mayor)+1}: ${mayor}")
+print(f"Menor gasto día {gastos.index(menor)+1}: ${menor}")
+print(f"Días sobre promedio: {sum(1 for g in gastos if g > promedio)}")
+if total > 20: print("Recomendación: Busca ahorrar, usa bus o camina distancias cortas")
