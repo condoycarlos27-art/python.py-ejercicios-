@@ -1,0 +1,10 @@
+nums = [int(input(f"Número {i+1}: ")) for i in range(10)]
+def es_primo(n):
+    if n <= 1: return False
+    return sum(1 for d in range(1, n+1) if n % d == 0) == 2
+
+primos = [(i, n) for i, n in enumerate(nums) if es_primo(n)]
+print(f"Primos encontrados: {len(primos)}")
+for pos, val in primos: print(f" - {val} en posición {pos}")
+print(f"Suma primos: {sum(v for _, v in primos)}")
+print("Mayoría son primos" if len(primos) > 5 else "Mayoría NO son primos")
