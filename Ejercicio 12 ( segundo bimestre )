@@ -1,0 +1,13 @@
+edades = []
+for i in range(20):
+    while True:
+        e = int(input(f"Edad {i+1}: "))
+        if 15 <= e <= 40: edades.append(e); break
+promedio = sum(edades)/20
+menores = sum(1 for e in edades if e < 18)
+medio = sum(1 for e in edades if 18 <= e <= 25)
+mayores = sum(1 for e in edades if e > 25)
+moda = max(set(edades), key=edades.count)
+print(f"Promedio: {promedio:.2f}")
+print(f"<18: {menores}, 18-25: {medio}, >25: {mayores}")
+print(f"Moda: {moda} se repite {edades.count(moda)} veces")
