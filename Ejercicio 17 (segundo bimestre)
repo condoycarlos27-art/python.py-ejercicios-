@@ -1,0 +1,8 @@
+nums = [int(input(f"Número {i+1}: ")) for i in range(12)]
+buscar = int(input("Número a buscar: "))
+pos = [i for i, n in enumerate(nums) if n == buscar]
+if not pos:
+    print("No existe en el arreglo")
+else:
+    print(f"Aparece {len(pos)} veces en posiciones: {pos}")
+    print(f"Porcentaje: {len(pos)*100/12:.1f}%")
