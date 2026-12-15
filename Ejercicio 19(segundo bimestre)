@@ -1,0 +1,11 @@
+notas = [float(input(f"Nota {i+1}: ")) for i in range(10)]
+invalidas = sum(1 for n in notas if n < 0 or n > 10)
+correcciones = 0
+for i in range(10):
+    while notas[i] < 0 or notas[i] > 10:
+        notas[i] = float(input(f"Nota {i+1} inválida ({notas[i]}). Ingrese 0-10: "))
+        correcciones += 1
+promedio = sum(notas)/10
+print(f"Notas inválidas iniciales: {invalidas}")
+print(f"Correcciones: {correcciones}")
+print(f"Promedio final: {promedio:.2f}, Notas corregidas: {notas}")
