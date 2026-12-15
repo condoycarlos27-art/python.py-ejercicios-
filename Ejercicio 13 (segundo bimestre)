@@ -1,0 +1,13 @@
+asist = []
+for i in range(10):
+    while True:
+        a = int(input(f"Asistencias estudiante {i+1} (0-5): "))
+        if 0 <= a <= 5: asist.append(a); break
+promedio = sum(asist)/10
+perfecta = sum(1 for a in asist if a == 5)
+faltan = sum(1 for a in asist if a < 3)
+print(f"Promedio asistencia: {promedio:.2f} de 5")
+print(f"Perfecta (5): {perfecta}, Faltaron >2 días: {faltan}")
+print(f"Mayor: Est {asist.index(max(asist))+1} con {max(asist)}")
+print(f"Menor: Est {asist.index(min(asist))+1} con {min(asist)}")
+if promedio/5*100 < 70: print("Alerta: promedio menor al 70%")
