@@ -1,0 +1,17 @@
+notas = []
+for i in range(10):
+    while True:
+        n = float(input(f"Nota {i+1}: "))
+        if 0 <= n <= 10: notas.append(n); break
+promedio = sum(notas)/10
+mayor = max(notas); menor = min(notas)
+rango = mayor - menor
+aprob = sum(1 for n in notas if n >= 7)
+reprob = 10 - aprob
+porc = aprob*100/10
+print(f"--- RESUMEN FINAL ---")
+print(f"Promedio: {promedio:.2f}, Máx: {mayor}, Mín: {menor}, Rango: {rango}")
+print(f"Aprobados: {aprob}, Reprobados: {reprob}, % Aprobación: {porc:.1f}%")
+if porc > 80: print("Rendimiento: Alto")
+elif porc >= 50: print("Rendimiento: Medio")
+else: print("Rendimiento: Bajo")
