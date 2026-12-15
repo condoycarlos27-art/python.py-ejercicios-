@@ -1,0 +1,17 @@
+notas = []
+for i in range(15):
+    while True:
+        n = float(input(f"Nota {i+1}: "))
+        if 0 <= n <= 10: notas.append(n); break
+prom_inicial = sum(notas)/15
+cant_recup = 0
+for i in range(15):
+    if notas[i] < 7:
+        cant_recup += 1
+        nueva = float(input(f"Recuperación estudiante {i+1} (nota actual {notas[i]}): "))
+        if nueva > notas[i]: notas[i] = nueva
+prom_final = sum(notas)/15
+aprobados = sum(1 for n in notas if n >= 7)
+print(f"Promedio inicial: {prom_inicial:.2f}")
+print(f"Deben recuperación: {cant_recup}")
+print(f"Promedio final: {prom_final:.2f}, Aprobados final: {aprobados}")
