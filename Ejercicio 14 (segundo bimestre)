@@ -1,0 +1,13 @@
+precios = [float(input(f"Precio {i+1}: $")) for i in range(7)]
+finales = []
+cont = 0
+for p in precios:
+    if p > 15:
+        finales.append(p*0.90); cont += 1
+    else:
+        finales.append(p)
+print(f"Total original: ${sum(precios):.2f}")
+print(f"Total con descuento: ${sum(finales):.2f}")
+print(f"Con descuento: {cont} productos, Ahorro: ${sum(precios)-sum(finales):.2f}")
+for i,(o,f) in enumerate(zip(precios,finales)):
+    print(f"Prod {i+1}: ${o:.2f} -> ${f:.2f}")
