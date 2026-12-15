@@ -1,22 +1,13 @@
-Inicio
-  Definir stock[8], total, promedio Como Entero/Real
-  Definir i, bajo, posMayor, posMenor Como Entero
-  Para i <- 0 Hasta 7 Hacer
-    Repetir Leer stock[i] Hasta Que stock[i] >= 0
-  FinPara
-  total <- 0; bajo <- 0
-  Para i <- 0 Hasta 7 Hacer
-    total <- total + stock[i]
-    Si stock[i] < 5 Entonces bajo <- bajo + 1 FinSi
-  FinPara
-  promedio <- total / 8
-  mayor <- stock[0]; menor <- stock[0]; posMayor <- 0; posMenor <- 0
-  Para i <- 1 Hasta 7 Hacer
-    Si stock[i] > mayor Entonces mayor <- stock[i]; posMayor <- i FinSi
-    Si stock[i] < menor Entonces menor <- stock[i]; posMenor <- i FinSi
-  FinPara
-  Escribir "Productos a reponer (stock < 5):"
-  Para i <- 0 Hasta 7 Hacer
-    Si stock[i] < 5 Entonces Escribir "Producto ", i+1, " stock: ", stock[i] FinSi
-  FinPara
-Fin
+stock = []
+for i in range(8):
+    while True:
+        s = int(input(f"Stock producto {i+1}: "))
+        if s >= 0: stock.append(s); break
+total = sum(stock); promedio = total/8
+bajo = sum(1 for s in stock if s < 5)
+print(f"Total: {total}, Promedio: {promedio:.2f}, Stock bajo: {bajo}")
+print(f"Mayor: Producto {stock.index(max(stock))+1} con {max(stock)}")
+print(f"Menor: Producto {stock.index(min(stock))+1} con {min(stock)}")
+print("Reposición:")
+for i,s in enumerate(stock):
+    if s < 5: print(f" - Producto {i+1}: {s} unidades")
