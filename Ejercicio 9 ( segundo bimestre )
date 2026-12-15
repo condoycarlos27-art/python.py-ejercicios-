@@ -1,0 +1,10 @@
+temp = [float(input(f"Temp día {i+1}: ")) for i in range(10)]
+promedio = sum(temp)/10
+cont25 = sum(1 for t in temp if t > 25)
+print(f"Promedio: {promedio:.2f}")
+print(f"Mayor: {max(temp)} día {temp.index(max(temp))+1}")
+print(f"Menor: {min(temp)} día {temp.index(min(temp))+1}")
+print(f"Días >25°C: {cont25}")
+if promedio > 25: print("Caluroso")
+elif promedio >= 20: print("Templado")
+else: print("Fresco")
