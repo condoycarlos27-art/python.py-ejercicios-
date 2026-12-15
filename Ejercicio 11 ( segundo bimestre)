@@ -1,0 +1,8 @@
+ventas = [float(input(f"Ventas día {i+1}: $")) for i in range(6)]
+total = sum(ventas); promedio = total/6
+cont100 = sum(1 for v in ventas if v > 100)
+porc = cont100*100/6
+print(f"Total: ${total:.2f}, Promedio: ${promedio:.2f}")
+print(f"Mayor: Día {ventas.index(max(ventas))+1} ${max(ventas)}")
+print(f"Menor: Día {ventas.index(min(ventas))+1} ${min(ventas)}")
+print(f"Días >$100: {cont100}, Porcentaje: {porc:.1f}%")
