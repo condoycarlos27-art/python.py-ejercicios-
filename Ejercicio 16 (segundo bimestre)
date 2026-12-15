@@ -1,0 +1,9 @@
+notas = [float(input(f"Nota {i+1}: ")) for i in range(8)]
+# Burbuja
+for i in range(8):
+    for j in range(0, 7-i):
+        if notas[j] > notas[j+1]:
+            notas[j], notas[j+1] = notas[j+1], notas[j]
+print("Ordenado:", notas)
+mediana = (notas[3] + notas[4]) / 2
+print(f"Mediana: {mediana}, Mín: {notas[0]}, Máx: {notas[7]}, Diferencia: {notas[7]-notas[0]}")
