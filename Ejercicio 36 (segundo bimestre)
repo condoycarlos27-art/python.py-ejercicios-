@@ -1,0 +1,17 @@
+m = int(input("Filas: "))
+n = int(input("Columnas: "))
+A = []
+for i in range(m):
+    fila = []
+    for j in range(n):
+        fila.append(float(input(f"[{i+1}][{j+1}]: ")))
+    A.append(fila)
+
+f1 = int(input("Fila 1: ")) - 1
+f2 = int(input("Fila 2: ")) - 1
+aux = A[f1]
+A[f1] = A[f2]
+A[f2] = aux
+
+for fila in A:
+    print(fila)
