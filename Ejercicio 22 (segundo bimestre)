@@ -1,0 +1,6 @@
+A = leer()
+suma = 0
+for fila in A:
+    for x in fila:
+        suma += x
+print("Suma:", suma)
