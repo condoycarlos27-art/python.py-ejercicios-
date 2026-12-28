@@ -1,2 +1,19 @@
-A = leer()
-for i, fila in enumerate(A): print(f"Fila {i+1}:", sum(fila))
+m = int(input("Filas: "))
+n = int(input("Columnas: "))
+
+A = []
+for i in range(m):
+    fila = []
+    for j in range(n):
+        fila.append(float(input(f"[{i+1}][{j+1}]: ")))
+    A.append(fila)
+
+T = [[A[i][j] for i in range(m)] for j in range(n)]
+
+print("Original:")
+for fila in A:
+    print(fila)
+
+print("Transpuesta:")
+for fila in T:
+    print(fila)           
