@@ -1,0 +1,18 @@
+def leer(cuadrada=False, entero=False):
+    if cuadrada:
+        m = n = int(input("Orden: "))
+    else:
+        m = int(input("Filas: "))
+        n = int(input("Columnas: "))
+    A = []
+    for i in range(m):
+        fila = []
+        for j in range(n):
+            d = input(f"[{i+1}][{j+1}]: ")
+            fila.append(int(d) if entero else float(d))
+        A.append(fila)
+    return A
+
+def mostrar(A):
+    for fila in A:
+        print("\t".join(str(x) for x in fila))
