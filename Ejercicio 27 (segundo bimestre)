@@ -1,0 +1,12 @@
+n = int(input("Orden: "))
+A = []
+for i in range(n):
+    fila = []
+    for j in range(n):
+        fila.append(float(input(f"[{i+1}][{j+1}]: ")))
+    A.append(fila)
+
+suma = 0
+for i in range(n):
+    suma += A[i][i]
+print("Suma:", suma)
