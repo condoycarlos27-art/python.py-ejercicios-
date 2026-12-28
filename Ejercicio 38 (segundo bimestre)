@@ -1,0 +1,19 @@
+m = int(input("Filas: "))
+n = int(input("Columnas: "))
+A = []
+for i in range(m):
+    fila = []
+    for j in range(n):
+        fila.append(int(input(f"[{i+1}][{j+1}]: ")))
+    A.append(fila)
+
+pares = 0
+impares = 0
+for i in range(m):
+    for j in range(n):
+        if A[i][j] % 2 == 0:
+            pares += 1
+        else:
+            impares += 1
+print("Pares:", pares)
+print("Impares:", impares)
