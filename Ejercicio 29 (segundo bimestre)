@@ -1,0 +1,19 @@
+m = int(input("Filas: "))
+n = int(input("Columnas: "))
+A = []
+for i in range(m):
+    fila = []
+    for j in range(n):
+        fila.append(float(input(f"[{i+1}][{j+1}]: ")))
+    A.append(fila)
+
+menor = A[0][0]
+f = 0
+c = 0
+for i in range(m):
+    for j in range(n):
+        if A[i][j] < menor:
+            menor = A[i][j]
+            f = i
+            c = j
+print("Minimo:", menor, "fila", f+1, "columna", c+1)
