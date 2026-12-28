@@ -1,0 +1,2 @@
+A = leer()
+for i, fila in enumerate(A): print(f"Fila {i+1}:", sum(fila))
