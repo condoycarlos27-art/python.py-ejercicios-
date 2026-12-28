@@ -1,0 +1,15 @@
+m = int(input("Filas: "))
+n = int(input("Columnas: "))
+A = []
+for i in range(m):
+    fila = []
+    for j in range(n):
+        fila.append(float(input(f"[{i+1}][{j+1}]: ")))
+    A.append(fila)
+
+suma = 0
+for i in range(m):
+    for j in range(n):
+        suma += A[i][j]
+promedio = suma / (m * n)
+print(f"Promedio: {promedio:.2f}")
