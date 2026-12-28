@@ -1,0 +1,16 @@
+m = int(input("Filas: "))
+n = int(input("Columnas: "))
+A = []
+for i in range(m):
+    fila = []
+    for j in range(n):
+        fila.append(float(input(f"[{i+1}][{j+1}]: ")))
+    A.append(fila)
+
+valor = float(input("Valor: "))
+contador = 0
+for i in range(m):
+    for j in range(n):
+        if A[i][j] > valor:
+            contador += 1
+print("Mayores:", contador)
