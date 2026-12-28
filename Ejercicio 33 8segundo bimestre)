@@ -1,0 +1,19 @@
+m = int(input("Filas: "))
+n = int(input("Columnas: "))
+A = []
+for i in range(m):
+    fila = []
+    for j in range(n):
+        fila.append(float(input(f"[{i+1}][{j+1}]: ")))
+    A.append(fila)
+
+k = float(input("Escalar: "))
+B = []
+for i in range(m):
+    fila = []
+    for j in range(n):
+        fila.append(A[i][j] * k)
+    B.append(fila)
+
+for fila in B:
+    print(fila)
